@@ -1,0 +1,13 @@
+#FIBONACCI SERIES
+
+def fibo(n):
+  if(n==0):
+    return 0
+  if (n==1):
+    return 1
+  if(n==-1):
+    dp[n]=fibo(n-1,dp)+fibo(n-2,dp)
+return dp[n]
+n=int(input())
+fibo(n,dp)
+
